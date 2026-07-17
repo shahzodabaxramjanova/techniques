@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technique Management System</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+        }
+
+        nav{
+            background:#2563eb;
+            color:white;
+            padding:18px 50px;
+        }
+
+        nav h2{
+            display:inline;
+        }
+
+        .container{
+            width:90%;
+            margin:40px auto;
+        }
+
+        .title{
+            text-align:center;
+            margin-bottom:40px;
+        }
+
+        .cards{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            width:260px;
+            background:white;
+            border-radius:10px;
+            padding:25px;
+            text-align:center;
+            box-shadow:0 5px 15px rgba(0,0,0,.1);
+        }
+
+        .card h3{
+            margin-bottom:15px;
+            color:#2563eb;
+        }
+
+        .card p{
+            color:#666;
+            margin-bottom:20px;
+        }
+
+        .card a{
+            text-decoration:none;
+            background:#2563eb;
+            color:white;
+            padding:10px 20px;
+            border-radius:6px;
+            display:inline-block;
+        }
+
+        .card a:hover{
+            background:#1d4ed8;
+        }
+    </style>
+
+</head>
+<body>
+
+<nav>
+    <h2>Technique Management System</h2>
+</nav>
+
+<div class="container">
+
+    <div class="title">
+        <h1>Welcome</h1>
+        <p>Manage your techniques easily.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Techniques</h3>
+            <p>View all techniques.</p>
+
+            <a href="{% url 'technique-list' %}">
+                Open
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Create Technique</h3>
+            <p>Add a new technique.</p>
+
+            <a href="{% url 'technique-create' %}">
+                Create
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Categories</h3>
+            <p>Technique categories.</p>
+
+            <a href="#">
+                View
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Brands</h3>
+            <p>Technique brands.</p>
+
+            <a href="#">
+                View
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
